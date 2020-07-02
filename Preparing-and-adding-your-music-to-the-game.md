@@ -1,5 +1,3 @@
-# Preparing and adding your music to the game
-
 ## 1. Converting your music to ogg vorbis format
 
 <br>**Warning**! I strongly recommend to use Audacity to convert your music to ogg format!
