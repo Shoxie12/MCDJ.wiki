@@ -8,4 +8,4 @@ Here you will find detailed information about installing, configuring, and worki
 You can find all crafts [here](https://github.com/Shoxie12/MCDJ/wiki/Crafts).
 
 ### Thank you for using MCDJ, i hope you find it useful! 
-_Spetial thanks to [Captainploo](https://www.curseforge.com/members/captainploo/projects) for help with creating this wiki_
+_Special thanks to [Captainploo](https://www.curseforge.com/members/captainploo/projects) for help with creating this wiki_
