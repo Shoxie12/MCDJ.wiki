@@ -9,7 +9,7 @@ _At this point you can check logs for string “MCDJ successfully installed!” 
 ### 3. [Convert your music to ogg vorbis format.](https://github.com/Shoxie12/MCDJ/wiki/Preparing-and-adding-your-music-to-the-game#1-converting-your-music-to-ogg-vorbis-format)
 
 ### 4. Put your .ogg files to MCDJ’s music folder (this folder will be created automatically at step 2).
-By default, this folder is located at “.minecraft\.mcdj\assets\mcdj\sounds\streaming”.
+By default, this folder is located at “.minecraft\\.mcdj\assets\mcdj\sounds\streaming”.
 <br>_For convenience, MCDJ creates shortcut called “Music” to this folder in root Minecraft directory._
 
 Path to streaming folder can be changed in [Config file](https://github.com/Shoxie12/MCDJ/wiki/Mod-config).
