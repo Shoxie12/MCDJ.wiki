@@ -1,5 +1,3 @@
-# Getting music discs in survival
-
 You can't find or craft music discs, but you can **write them by using a blank music disc with music generator**. 
 <br>There is a few steps how to get your music discs:
 1. Craft music generator
