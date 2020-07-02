@@ -15,7 +15,7 @@ There is a simple steps how to convert your music into ogg:
 <br>Also you can use [AIMP](https://www.aimp.ru/) for this.
 ## 2. Adding ogg files to the game
 
-<br>If you don’t set custom path in mod config, music folder should be locate at “.minecraft\.mcdj\assets\mcdj\sounds\streaming”.
+<br>If you don’t set custom path in mod config, music folder should be locate at “.minecraft\\.mcdj\assets\mcdj\sounds\streaming”.
 <br>You also can find a shortcut(or symlink if you’re on linux) called “Music” to this folder in minecraft root Directory.
 <br>All you need to do is just put all your .ogg files into this folder. 
 
