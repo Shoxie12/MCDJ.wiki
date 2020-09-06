@@ -11,14 +11,21 @@
 <br>examples: 'mods' = /.minecraft/mods/; 'misc/folder = /.minecraft/misc/folder
 <br>**Warning**: DO NOT set absolute path!
 
-* ShotcutRequied (default = “true”)
-<br>This option tell mcdj to create shotcut to steaming folder or not.
-
-* VanilaRecordsEnabled (default = “true”)
-<br>This option allow music generator to produce vanilla records
+* Shortcut(default = “true”)
+<br>Let MCDJ create shortcut called \"Music\" to streaming folder in .minecraft
 
 * HeadlessMode (default = “false”)
 <br>This option prevent mcdj from creating music discs, but sounds will be registered as usually. 
 <br>To play your music you can use the playsound command. 
 <br>Example: /playsound mcdj:*trackname* record *playername*
 <br>The track name are same as .ogg file name
+
+* HiresDiscTextures (default = “false”)
+<br>Enables high resolution disc texture (recommended for use with album arts)
+
+* AlbumArt (default = “false”)
+<br>Draws album art on top of the disc if possible
+
+* LegacyMusicGenerator (default = “false”)
+<br>Returns an old Music Generator, that give you the random music disc 
+<br>when you use the blank disc on it.
