@@ -2,8 +2,8 @@ You can't find or craft music discs, but you can **write them by using a blank m
 <br>There is a few steps how to get your music discs:
 1. Craft music generator
 2. Get some blank discs
-3. Put blank disc in main hand and use it on music generator to write it.
-And then you will get a random music disc. 
+3. Open music generator gui and put the blank disc in main slot. Then select any track and click "Generate".
+And then you will get music disc with selected track. 
 
 There are 3 ways to get blank discs in survival:
 - It can be found in dungeon chests.
