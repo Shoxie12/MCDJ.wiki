@@ -1,8 +1,8 @@
 # Mod configuration explanation:
 
-### There is a 5 options in config:
+### There is a 7 options in config:
 
-* MCDJRootFolderName (default = “.mcdj”)
+* RootFolderName (default = “.mcdj”)
 <br>This option changes the name of mcdj’s root folder. **Should not be empty!**
 
 * MCDJPath (default = “”)
