@@ -3,6 +3,9 @@
 <br>**Warning**! I strongly recommend to use Audacity to convert your music to ogg format!
 <br>If you use different converter, for example random online converter, Minecraft may NOT work with that file, even it was successfully registered in game.
 
+Also note that every ogg file should be converterd to **mono**. <br>If you convert your music to stereo format, then it will play as ambient sound.
+**<br>So if you don't like to listening to music from the jukebox everywhere, please convert it to mono**.
+
 There is a simple steps how to convert your music into ogg: 
 (This is going of Audacity 2.4.1 as of  6/24/2020).
 
