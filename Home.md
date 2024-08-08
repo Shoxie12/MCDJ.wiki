@@ -7,8 +7,6 @@
 
 * [Getting music discs in survival](https://github.com/Shoxie12/MCDJ/wiki/Getting-music-discs-in-survival)
 
-* [[Outdated] Manually converting audio files](https://github.com/Shoxie12/MCDJ/wiki/Preparing-and-adding-your-music-to-the-game)
-
 <br>
 
 [Crafts](https://github.com/Shoxie12/MCDJ/wiki/Crafts)
