@@ -47,5 +47,5 @@
 ~~<br>Draws album art on top of the disc if possible~~
 
 ~~* LegacyMusicGenerator (default = “false”)~~
-~~<br>Returns an old Music Generator, that give you the random music disc ~~
+~~<br>Returns an old Music Generator, that give you the random music disc~~
 ~~<br>when you use the blank disc on it.~~
