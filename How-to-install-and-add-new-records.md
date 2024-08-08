@@ -3,11 +3,13 @@
 
 ### 1. Download the .jar file and put it in your mods folder.
 
-### 2. Launch Minecraft and wait until it finish loads and shows you the main menu. Open mods menu, then find MCDJ in your mods list and finally click on "Config" button in the left bottom.
+### 2. [Install FFmpeg (required for mp3 autoconvertion)](https://www.wikihow.com/Install-FFmpeg-on-Windows)
+
+### 3. Launch Minecraft and wait until it finish loads and shows you the main menu. Open mods menu, then find MCDJ in your mods list and finally click on "Config" button in the left bottom.
 
 
 
-### 3. Now just Drag & Drop a folder with your music (with mp3/ogg files) into playlist menu
+### 4. Now just Drag & Drop a folder with your music (with mp3/ogg files) into playlist menu
 ### (Folders will be scanned recursively)
 
 
