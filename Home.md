@@ -3,7 +3,7 @@
 
 <br><br>
 
-* [How to install and add some music to the game](https://github.com/Shoxie12/MCDJ/wiki/Installing)
+* [How to install and add some music to the game](https://github.com/Shoxie12/MCDJ/wiki/How-to-install-and-add-new-records)
 
 * [Getting music discs in survival](https://github.com/Shoxie12/MCDJ/wiki/Getting-music-discs-in-survival)
 
