@@ -1,6 +1,6 @@
 ## Music generator
 
-Needed to turn a blank disc into any normal music disc
+A blank record writer. With music generator you can get any custom record you want
 
 
 **Recipe**:
@@ -13,8 +13,8 @@ Needed to turn a blank disc into any normal music disc
 ![Music generator](https://raw.githubusercontent.com/Shoxie12/MCDJ/1.16.1/Screenshots/screen5.png)
 
 
-## Blank Music Disc
-Can be turned into normal record by using it in music generator
+## Blank Record
+Empty music disc. Can be writed by music generator.
 
 
 **Recipe**:
@@ -25,7 +25,7 @@ Can be turned into normal record by using it in music generator
 ![Blank Music Disc](https://raw.githubusercontent.com/Shoxie12/MCDJ/1.16.1/Screenshots/screen4.png)
 
 ## Obsidian plate
-Used in craft the blank music disc
+Can be used to craft blank record
 
 
 **Recipe**:
